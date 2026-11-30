@@ -2173,9 +2173,10 @@ select {
         padding: 1.25rem;
     }
 
+    /* 80px: the title and price (with the row's padding) need about 76px - a smaller picture left a gap under it */
     .wish-image {
-        width: 72px;
-        height: 72px;
+        width: 80px;
+        height: 80px;
     }
 
     .wish {
