@@ -1639,9 +1639,11 @@ select {
 
 .wish-image {
     flex: none;
+    /* Always square, whatever the picture's shape - it's cropped to fit (object-fit: cover).
+       The row is at least as tall as the picture; if the text needs more, the picture stays at the top. */
     width: 88px;
-    min-height: 88px;
-    align-self: stretch; /* from the row's top edge to its bottom edge, however tall the row gets */
+    height: 88px;
+    align-self: flex-start;
     object-fit: cover;
     background: var(--surface-soft);
     display: block;
@@ -2173,7 +2175,7 @@ select {
 
     .wish-image {
         width: 72px;
-        min-height: 72px;
+        height: 72px;
     }
 
     .wish {
@@ -6475,7 +6477,7 @@ div.wish.wish-static {
 /* The wish rows, a little smaller than on the list page */
 .landing-preview .wish-image {
     width: 64px;
-    min-height: 64px;
+    height: 64px;
 }
 
 .landing-preview .wish-row.has-quick .wish {
